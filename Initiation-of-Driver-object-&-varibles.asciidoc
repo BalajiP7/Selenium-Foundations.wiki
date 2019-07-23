@@ -106,6 +106,7 @@ There are two kinds of waits.
     - You will only need one additional package to import.
 
 To start using an implicit wait, you would have to import this package into your code.
+  
    import java.util.concurrent.TimeUnit;
 
 Then on the instantiation part of your code, add this.
