@@ -104,6 +104,7 @@ There are two kinds of waits.
     - It is simpler to code than Explicit Waits.
     - It is usually declared in the instantiation part of the code.
     - You will only need one additional package to import.
+
 To start using an implicit wait, you would have to import this package into your code.
    import java.util.concurrent.TimeUnit;
 
