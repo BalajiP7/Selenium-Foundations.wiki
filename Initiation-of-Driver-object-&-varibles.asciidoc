@@ -105,11 +105,10 @@ There are two kinds of waits.
     - It is usually declared in the instantiation part of the code.
     - You will only need one additional package to import.
 To start using an implicit wait, you would have to import this package into your code.
-  
-  import java.util.concurrent.TimeUnit;
+   import java.util.concurrent.TimeUnit;
 
 Then on the instantiation part of your code, add this.
-  driver.manage().timeouts().implicitlyWait(10,TimeUnit.Seconds)
+   driver.manage().timeouts().implicitlyWait(10,TimeUnit.Seconds)
 
 Explicit Wait
  Waits for specified amount of time for a certain condition to be true.
