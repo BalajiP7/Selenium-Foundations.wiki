@@ -7,9 +7,9 @@ Importing Packages:
 
 Instantiating WebDriver object & Variables:
 
-   WebDriver driver;
+    WebDriver driver;
 
-   driver = new FireFoxDriver(); or driver = new ChromeDriver();
+    driver = new FireFoxDriver(); or driver = new ChromeDriver();
 
 Launching Browser Session and directs to specified Url:
 
@@ -19,24 +19,26 @@ Launching Browser Session and directs to specified Url:
 
 Get the Actual Page Title:
  
-   The WebDriver class has the getTitle() method to get the page title of currently loaded page.
+    The WebDriver class has the getTitle() method to get the page title of currently loaded page.
 
-   String actualTitle = driver.getTitle();
+    String actualTitle = driver.getTitle();
 
 Compare Actual values and Expected values:
    
-   if(actualTitle.contentEquals(expectedTitle)){
+    if(actualTitle.contentEquals(expectedTitle)){
       System.out.println("Test Passed");
-   } else{
+    } else{
       System.out.println("Test Failed");
-   } 
+    } 
 
 To Terminate the browser session:
+    
     The WebDriver class has the close() method to terminate the browser session.
     driver.close();
 
 To Terminate the entire programe:
-   System.exit(0);
+   
+    System.exit(0);
 
 Get Commands
 Get commands fetch various important information about the page/element. Here are some important "get" commands you must be familiar with.
