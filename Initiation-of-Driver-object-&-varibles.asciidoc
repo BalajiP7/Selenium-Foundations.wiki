@@ -86,48 +86,56 @@ These commands allow you to  refresh,go-into and switch back and forth between d
 
 Closing and Quitting Browser Windows
 
-close() Sample usage:  	
-Needs no parameters
-It closes only the browser window that WebDriver is currently controlling.
+  close() Sample usage:  	
+   - Needs no parameters
+   - It closes only the browser window that WebDriver is currently controlling.
 
-quit() Sample usage:  	
-Needs no parameters
-It closes all windows that WebDriver has opened.
+  quit() Sample usage:  	
+   - Needs no parameters
+   - It closes all windows that WebDriver has opened.
 
 Waits
 There are two kinds of waits.
 
-1. Implicit wait - used to set the default waiting time throughout the program
-2. Explicit wait - used to set the waiting time for a particular instance only
+  1. Implicit wait - used to set the default waiting time throughout the program
+  2. Explicit wait - used to set the waiting time for a particular instance only
 
-Implicit Wait
-- It is simpler to code than Explicit Waits.
-- It is usually declared in the instantiation part of the code.
-- You will only need one additional package to import.
+  Implicit Wait
+    - It is simpler to code than Explicit Waits.
+    - It is usually declared in the instantiation part of the code.
+    - You will only need one additional package to import.
 To start using an implicit wait, you would have to import this package into your code.
-   import java.util.concurrent.TimeUnit;
+  
+  import java.util.concurrent.TimeUnit;
+
 Then on the instantiation part of your code, add this.
-   driver.manage().timeouts().implicitlyWait(10,TimeUnit.Seconds)
+  driver.manage().timeouts().implicitlyWait(10,TimeUnit.Seconds)
 
 Explicit Wait
  Waits for specified amount of time for a certain condition to be true.
 
 Syntax:
-WebDriverWait wait = new WebDriverWait(driver,10);
-wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("password")));
+
+ WebDriverWait wait = new WebDriverWait(driver,10);
+ wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("password")));
 
 Conditions
+
 Following  methods are used  in conditional and looping operations --
-1. isEnabled() is used when you want to verify whether a certain element is enabled or not before executing a command.
-2. isDisplayed() is used when you want to verify whether a certain element is displayed or not before executing a command.
-3. isSelected() is used when you want to verify whether a certain check box, radio button, or option in a drop-down box is selected. It does not work on other elements.
+
+  1. isEnabled() is used when you want to verify whether a certain element is enabled or not before executing a command.
+  2. isDisplayed() is used when you want to verify whether a certain element is displayed or not before executing a command.
+  3. isSelected() is used when you want to verify whether a certain check box, radio button, or option in a drop-down box is selected. It does not work on other elements.
 
 Using ExpectedConditions
+
 The ExpectedConditions class offers a wider set of conditions that you can use in conjunction with WebDriverWait's until() method.
+
 Below are some of the most common ExpectedConditions methods.
-1. alertIsPresent() - waits until an alert box is displayed.
-2. elementToBeClickable() - Waits until an element is visible and, at the same time, enabled. The sample code below will wait until the element with id="username" to become visible and enabled first before assigning that element as a WebElement variable named "txtUserName".
-3. frameToBeAvailableAndSwitchToIt() - Waits until the given frame is already available, and then automatically switches to it.
+
+  1. alertIsPresent() - waits until an alert box is displayed.
+  2. elementToBeClickable() - Waits until an element is visible and, at the same time, enabled. The sample code below will wait until the element with id="username" to become visible and enabled first before assigning that element as a WebElement variable named "txtUserName".
+  3. frameToBeAvailableAndSwitchToIt() - Waits until the given frame is already available, and then automatically switches to it.
 
 
 
