@@ -8,7 +8,6 @@ Importing Packages:
 Instantiating WebDriver object & Variables:
 
     WebDriver driver;
-
     driver = new FireFoxDriver(); or driver = new ChromeDriver();
 
 Launching Browser Session and directs to specified Url:
@@ -20,7 +19,6 @@ Launching Browser Session and directs to specified Url:
 Get the Actual Page Title:
  
     The WebDriver class has the getTitle() method to get the page title of currently loaded page.
-
     String actualTitle = driver.getTitle();
 
 Compare Actual values and Expected values:
@@ -41,29 +39,30 @@ To Terminate the entire programe:
     System.exit(0);
 
 Get Commands
-Get commands fetch various important information about the page/element. Here are some important "get" commands you must be familiar with.
 
-get() Sample usage:  	
-It automatically opens a new browser window and fetches the page that you specify inside its parentheses.
-It is the counterpart of Selenium IDE's "open" command.
-The parameter must be a String object.
+   Get commands fetch various important information about the page/element. Here are some important "get" commands you must be familiar with.
+
+  get() Sample usage:  	
+     - It automatically opens a new browser window and fetches the page that you specify inside its parentheses.
+     - It is the counterpart of Selenium IDE's "open" command.
+     - The parameter must be a String object.
 
 getTitle() Sample usage:  	
-Needs no parameters
-Fetches the title of the current page
-Leading and trailing white spaces are trimmed
-Returns a null string if the page has no title
+     - Needs no parameters
+     - Fetches the title of the current page
+     - Leading and trailing white spaces are trimmed
+     - Returns a null string if the page has no title
 
 getPageSource() Sample usage:  	
-Needs no parameters
-Returns the source code of the page as a String value
+     - Needs no parameters
+     - Returns the source code of the page as a String value
 
 getCurrentUrl() Sample usage:    	
-Needs no parameters
-Fetches the string representing the current URL that the browser is looking at
+     - Needs no parameters
+     - Fetches the string representing the current URL that the browser is looking at
 
 getText() Sample usage:  	
-Fetches the inner text of the element that you specify
+     - Fetches the inner text of the element that you specify
 
 Navigate commands
 
