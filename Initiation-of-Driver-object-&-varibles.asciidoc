@@ -40,49 +40,49 @@ To Terminate the entire programe:
 
 Get Commands
 
-   Get commands fetch various important information about the page/element. Here are some important "get" commands you must be familiar with.
+Get commands fetch various important information about the page/element. Here are some important "get" commands you must be familiar with.
 
   get() Sample usage:  	
      - It automatically opens a new browser window and fetches the page that you specify inside its parentheses.
      - It is the counterpart of Selenium IDE's "open" command.
      - The parameter must be a String object.
 
-getTitle() Sample usage:  	
+  getTitle() Sample usage:  	
      - Needs no parameters
      - Fetches the title of the current page
      - Leading and trailing white spaces are trimmed
      - Returns a null string if the page has no title
 
-getPageSource() Sample usage:  	
+  getPageSource() Sample usage:  	
      - Needs no parameters
      - Returns the source code of the page as a String value
 
-getCurrentUrl() Sample usage:    	
+  getCurrentUrl() Sample usage:    	
      - Needs no parameters
      - Fetches the string representing the current URL that the browser is looking at
 
-getText() Sample usage:  	
+  getText() Sample usage:  	
      - Fetches the inner text of the element that you specify
 
 Navigate commands
 
 These commands allow you to  refresh,go-into and switch back and forth between different web pages.
 
-navigate().to() Sample usage:  	
-It automatically opens a new browser window and fetches the page that you specify inside its parentheses.
-It does exactly the same thing as the get() method.
+  navigate().to() Sample usage:  	
+    - It automatically opens a new browser window and fetches the page that you specify inside its parentheses.
+    - It does exactly the same thing as the get() method.
 
-navigate().refresh() Sample usage:  	
-Needs no parameters.
-It refreshes the current page.
+  navigate().refresh() Sample usage:  	
+    - Needs no parameters.
+    - It refreshes the current page.
 
-navigate().back() Sample usage:  	
-Needs no parameters
-Takes you back by one page on the browser's history.
+  navigate().back() Sample usage:  	
+   - Needs no parameters
+   - Takes you back by one page on the browser's history.
 
-navigate().forward() Sample usage:  	
-Needs no parameters
-Takes you forward by one page on the browser's history.
+  navigate().forward() Sample usage:  	
+   - Needs no parameters
+   - Takes you forward by one page on the browser's history.
 
 Closing and Quitting Browser Windows
 
