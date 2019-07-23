@@ -1,0 +1,135 @@
+Importing Packages:
+
+  1. org.openqa.selenium.*- contains the WebDriver class needed to instantiate a new browser loaded with a specific driver
+
+  2. org.openqa.selenium.firefox.FirefoxDriver/ org.openqa.selenium.chrome.ChromeDriver - contains the FirefoxDriver/ChromeDriver class needed to instantiate a Firefox-specific driver onto the browser instantiated by the WebDriver class
+
+
+Instantiating WebDriver object & Variables:
+
+    WebDriver driver;
+
+    driver = new FireFoxDriver(); or driver = new ChromeDriver();
+
+Launching Browser Session and directs to specified Url:
+
+    WebDriver's get() method is used to launch a new browser session and directs it to the URL that you specify as its parameter.
+
+    driver.get(baseUrl);
+
+Get the Actual Page Title:
+ 
+    The WebDriver class has the getTitle() method to get the page title of currently loaded page.
+
+    String actualTitle = driver.getTitle();
+
+Compare Actual values and Expected values:
+   
+    if(actualTitle.contentEquals(expectedTitle)){
+      System.out.println("Test Passed");
+    } else{
+      System.out.println("Test Failed");
+    } 
+
+To Terminate the browser session:
+    
+    The WebDriver class has the close() method to terminate the browser session.
+    driver.close();
+
+To Terminate the entire programe:
+   
+    System.exit(0);
+
+Get Commands
+Get commands fetch various important information about the page/element. Here are some important "get" commands you must be familiar with.
+
+get() Sample usage:  	
+It automatically opens a new browser window and fetches the page that you specify inside its parentheses.
+It is the counterpart of Selenium IDE's "open" command.
+The parameter must be a String object.
+
+getTitle() Sample usage:  	
+Needs no parameters
+Fetches the title of the current page
+Leading and trailing white spaces are trimmed
+Returns a null string if the page has no title
+
+getPageSource() Sample usage:  	
+Needs no parameters
+Returns the source code of the page as a String value
+
+getCurrentUrl() Sample usage:    	
+Needs no parameters
+Fetches the string representing the current URL that the browser is looking at
+
+getText() Sample usage:  	
+Fetches the inner text of the element that you specify
+
+Navigate commands
+
+These commands allow you to  refresh,go-into and switch back and forth between different web pages.
+
+navigate().to() Sample usage:  	
+It automatically opens a new browser window and fetches the page that you specify inside its parentheses.
+It does exactly the same thing as the get() method.
+
+navigate().refresh() Sample usage:  	
+Needs no parameters.
+It refreshes the current page.
+
+navigate().back() Sample usage:  	
+Needs no parameters
+Takes you back by one page on the browser's history.
+
+navigate().forward() Sample usage:  	
+Needs no parameters
+Takes you forward by one page on the browser's history.
+
+Closing and Quitting Browser Windows
+
+close() Sample usage:  	
+Needs no parameters
+It closes only the browser window that WebDriver is currently controlling.
+
+quit() Sample usage:  	
+Needs no parameters
+It closes all windows that WebDriver has opened.
+
+Waits
+There are two kinds of waits.
+
+1. Implicit wait - used to set the default waiting time throughout the program
+2. Explicit wait - used to set the waiting time for a particular instance only
+
+Implicit Wait
+- It is simpler to code than Explicit Waits.
+- It is usually declared in the instantiation part of the code.
+- You will only need one additional package to import.
+To start using an implicit wait, you would have to import this package into your code.
+   import java.util.concurrent.TimeUnit;
+Then on the instantiation part of your code, add this.
+   driver.manage().timeouts().implicitlyWait(10,TimeUnit.Seconds)
+
+Explicit Wait
+ Waits for specified amount of time for a certain condition to be true.
+
+Syntax:
+WebDriverWait wait = new WebDriverWait(driver,10);
+wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("password")));
+
+Conditions
+Following  methods are used  in conditional and looping operations --
+1. isEnabled() is used when you want to verify whether a certain element is enabled or not before executing a command.
+2. isDisplayed() is used when you want to verify whether a certain element is displayed or not before executing a command.
+3. isSelected() is used when you want to verify whether a certain check box, radio button, or option in a drop-down box is selected. It does not work on other elements.
+
+Using ExpectedConditions
+The ExpectedConditions class offers a wider set of conditions that you can use in conjunction with WebDriverWait's until() method.
+Below are some of the most common ExpectedConditions methods.
+1. alertIsPresent() - waits until an alert box is displayed.
+2. elementToBeClickable() - Waits until an element is visible and, at the same time, enabled. The sample code below will wait until the element with id="username" to become visible and enabled first before assigning that element as a WebElement variable named "txtUserName".
+3. frameToBeAvailableAndSwitchToIt() - Waits until the given frame is already available, and then automatically switches to it.
+
+
+
+
