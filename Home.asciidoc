@@ -1,0 +1,12 @@
+Welcome to the Selenium-Foundations wiki!
+
+Selenium is a free (open source) automated testing suite for web applications across different browsers and platforms.
+
+Selenium was created by Jason Huggins in 2004. An engineer at ThoughtWorks, he was working on a web application that required frequent testing. Having realized that the repetitious Manual Testing of their application was becoming more and more inefficient, he created a JavaScript program that would automatically control the browser's actions. He named this program as the "JavaScriptTestRunner."
+
+It has four components.
+
+1. Selenium Integrated Development Environment (IDE)
+2. Selenium Remote Control (RC)
+3. WebDriver
+4. Selenium Grid
